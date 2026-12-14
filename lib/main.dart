@@ -721,6 +721,9 @@ class _DersProgramiDuzenlemeEkraniState extends State<DersProgramiDuzenlemeEkran
   @override
   void initState() {
     super.initState();
+    _yillikPlanlar = _varsayilanYillikPlanlar();
+    _sinifListeleri = _varsayilanSiniflar();
+    _verileriYukle();
     _seciliGun = widget.baslangicGunu;
   }
 
