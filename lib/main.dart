@@ -217,8 +217,8 @@ class _AnaSayfaKabuguState extends State<AnaSayfaKabugu> {
   ];
 
   late List<DersHucre> _programHucreleri = _varsayilanHucreler();
-  List<YillikPlanKaydi> _yillikPlanlar = _varsayilanYillikPlanlar();
-List<SinifKaydi> _sinifListeleri = _varsayilanSiniflar();
+ late List<YillikPlanKaydi> _yillikPlanlar;
+late List<SinifKaydi> _sinifListeleri;
 
   List<DersHucre> _varsayilanHucreler() => [
         for (final gun in _gunler)
