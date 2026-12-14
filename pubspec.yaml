@@ -1,5 +1,5 @@
 name: ogretmen_asistani
-description: Ders programı, yıllık plan ve günlük plan uygulaması.
+description: Ders programı, yıllık plan ve sınıf listeleri uygulaması.
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -10,6 +10,7 @@ dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.8
+  shared_preferences: ^2.3.3
 
 dev_dependencies:
   flutter_test:
